@@ -1,5 +1,7 @@
 `adb forward tcp:9999 localabstract:minitouch`  
 
+**Start minitouch before sending command**  
+`adb shell /data/local/tmp/minitouch`
 
 Use python tcp demo for sending command
 ```python
