@@ -30,13 +30,13 @@ At this point it might be useful to check the usage:
 adb shell /data/local/tmp/minitouch -h
 ```
 ## Useage
-* show help  
+### show help  
 `minitouch -h`
-* test minitouch via stdin  
+### test minitouch via stdin  
 `minitouch -i`
 
 
-Then input
+Then input to adb shell
 ```
 d 0 10 10 50
 c
